@@ -90,3 +90,15 @@ cargo build
 ## License
 
 MIT
+## Citation
+
+If you use zed-mcp-server-zai-vision in your work, cite it:
+
+```bibtex
+@misc{zed-mcp-server-zai-vision-2026,
+    author={RIIR AI},
+    title={{zed-mcp-server-zai-vision}},
+    year={2026},
+    howpublished={\url{https://github.com/katopz/zed-mcp-server-zai-vision}},
+}
+```
